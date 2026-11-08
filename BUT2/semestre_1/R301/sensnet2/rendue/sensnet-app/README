@@ -1,0 +1,25 @@
+voici un utilisateurs de test pour vous connecter :
+
+test@gmail.com
+pass1234
+
+
+toutes les fonctionalitées jusqu'a la séance 6 sont fonctionnel
+
+la Scéance 7 n'a pas été fini et ne marche actuellement pas 
+
+il y a un peux de css de fait sur les pages, il y en a peux mais cela fait que les pages 
+sont un minimum correctement agancer et agréable a l'oeuil
+
+un bouton déconnexion a été ajouter aux pages nécessitant d'être connecter (newSensors et Sensor)
+
+voici l'url pour chaque pages si vous préférer naviguer par url que pars boutons : 
+
+http://localhost:3000/              (pages principale)
+http://localhost:3000/users         (pages d'inscription)
+http://localhost:3000/connect       (pages de connexion)
+http://localhost:3000/disconnect    (pages de déconnexion)
+http://localhost:3000/sensors       (pages ou s'affiche le tableaux des Sensors relier a l'utilisateurs de la connexion)
+http://localhost:3000/newSensors    (pages pour ajouter un Sensors)
+
+

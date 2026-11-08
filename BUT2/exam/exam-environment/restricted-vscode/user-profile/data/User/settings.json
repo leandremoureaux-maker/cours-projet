@@ -1,0 +1,58 @@
+{
+    "editor.inlineSuggest.enabled": false,
+    "editor.quickSuggestions": {
+        "other": "inline",
+        "comments": false,
+        "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.parameterHints.enabled": false,
+    "github.copilot.enable": {
+        "*": false
+    },
+    "chat.sendElementsToChat.enagled": false,
+    "chat.emotyState.history.enabled": false,
+    "chat.agent.deniedNetworkDomains": [
+        "*"
+    ],
+    "workbench.settings.enableNaturalLanguageSearch": false,
+    "telemetry.telemetryLevel": "off",
+    "settingsSync.ignoredSettings": [],
+    "[c]": {
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.fixAll": "never"
+        }
+    },
+    "workbench.startupEditor": "none",
+    "workbench.activityBar.location": "hidden",
+    "workbench.statusBar.visible": true,
+    "editor.minimap.enabled": false,
+    "workbench.browser.enableChatTools": false,
+    "terminal.integrated.allowWorkspaceConfiguration": false,
+    "terminal.integrated.env.windows": {
+        "EXAM_MODE": "TRUE"
+    },
+    "terminal.integrated.env.osx": {
+        "EXAM_MODE": "TRUE"
+    },
+    "terminal.integrated.env.linux": {
+        "EXAM_MODE": "TRUE"
+    },
+    "workbench.colorTheme": "Red",
+    "workbench.colorCustomizations": {
+        "statusBar.background": "#00ff00",
+        "statusBar.foreground": "#000000",
+        "statusBar.noFolderBackground": "#b22222",
+        "titleBar.inactiveBackground": "#005a00",
+        "titleBar.inactiveForeground": "#ffffff",
+        "titleBar.activeBackground": "#00ff00",
+        "titleBar.activeForeground": "#000000"
+    },
+    "extensions.allowed": {
+        "llvm-vs-code-extensions.vscode-clangd": true,
+        "cschlosser.doxdocgen": true
+    },
+    "extensions.autoUpdate": "off",
+    "clangd.path": "/home/sandyuu/cours/BUT2/exam/exam-environment/restricted-vscode/user-profile/data/User/globalStorage/llvm-vs-code-extensions.vscode-clangd/install/23.1.0/clangd_23.1.0/bin/clangd"
+}

@@ -1,0 +1,19 @@
+extends layout
+
+block content
+  a.btn(href='disconnect') déconnexion
+  form(method='post')
+    h1 addSensor
+    if error 
+      p(style='color : red') #{error}
+    label(for='long') longitude:
+    input#long(type='number' name='long')
+    br
+    label(for='lat') latitude:
+    input#lat(type='number' name='lat')
+    br
+    label(for='alt') altitude:
+    input#alt(type='number' name='alt')
+    br
+    br
+    input#submit(type='submit' name='submit')

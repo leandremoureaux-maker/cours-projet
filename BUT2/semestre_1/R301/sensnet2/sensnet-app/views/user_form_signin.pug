@@ -1,0 +1,24 @@
+extends layout
+
+block content
+  form(method='post')
+    h1 inscription
+    if error 
+      p(style='color : red') #{error}
+    label(for='ln') Last name:
+    br
+    input#lname(type='text' name='lastname')
+    br
+    label(for='fn') First name:
+    br
+    input#fname(type='text' name='firstname')
+    br
+    label(for='email') Email:
+    br
+    input#email(type='text' name='email' pattern='*@*.*' required='')
+    br
+    label(for='pass') mdp:
+    br
+    input#pass(type='password' name='password')
+    br
+    input(type='submit' value='Submit')

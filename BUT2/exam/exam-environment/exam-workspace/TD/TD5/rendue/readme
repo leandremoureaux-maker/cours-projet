@@ -1,0 +1,14 @@
+modaliter d'utilisation : 
+le bouton entrer ne marche pas pour valider que l'on est le bonne utilisateur celon l'id
+
+
+détails sur le code : 
+
+a la ligne 142 j'utilise shutdown avant de de close a l'inverse du reste du tp
+je l'utilise car j'ai eu un problème en fermant le socket server_fd ou 
+le serveur ce fermait directement sans attendre que le fichier soit fini d'être lus
+ce qui faisait que le fichier n'étais pas envoyer.
+
+j'ai essayer en métant un sleep plus long avant le close mais cela mettait la même erreur j'ai donc opter pour un shutdown
+
+(le rendue d'avant a été effectuer avec mon outils si ce rendue est corompue veuillez comtabiliser celui si).

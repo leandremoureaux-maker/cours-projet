@@ -1,0 +1,11 @@
+commande de lancer de l'appli : php84 -S localhost:8080
+
+
+user de test :
+test@gmail.com
+mdp:
+test2006*
+
+
+insérer data commande : 
+curl -b "PHPSESSID= a récupérer dans f12 stockage " -X POST "http://localhost:8080/upload?suid= nom du capteur que vous aurez insérer en testant mon appli"      -d "timestamp=2026-09-24T16:58:00"      -d "acceleration_x=1.5"      -d "acceleration_y=-0.2"      -d "acceleration_z=9.81"

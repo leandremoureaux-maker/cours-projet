@@ -1,0 +1,135 @@
+package dataStruct;
+
+/**
+ *  classe de liste chainée simple et trier
+ * @param <E>
+ */
+public class LinkedSortedList<E extends Comparable<E>> implements SortedList<E> {
+	
+	/**
+	 * taille de la liste chainée
+	 */
+	private int size;
+	
+	/**
+	 * élément évitant les cas particuliers (ça valeur est forcément null)
+	 */
+	private Element sentinel;
+	
+	/**
+	 * ?
+	 */
+	private boolean increasing;
+	
+	/**
+	 * constructeur initiant la tialle a 0 , 
+	 * la sentinel a null, increasing a true, 
+	 * et créant un lien entre la sentinel et elle même
+	 */
+	public LinkedSortedList() {
+		this.size = 0;
+		this.increasing = true;
+		this.sentinel = new Element(null,this.sentinel);
+	}
+
+	/**
+	 * insert un élément dans la liste Chainée et refait les liens nécessaire
+	 * @param data donnée a donnée a l'élément a insérer
+	 */
+	public void insert (E data) {
+		Element nouvelElement;
+		if (data == null) {
+			throw new IllegalArgumentException("data ne peux pas être null") ;
+		}else {
+			Element current = this.sentinel.next;
+			if (this.increasing) {
+				while(!current.next.equals(this.sentinel) && current.next.theValue!=null && 0>= data.compareTo(current.next.theValue)) {
+					nouvelElement = new Element(data,sentinel);
+					current.next = nouvelElement;
+					this.size++;
+				}
+			}else {
+				while(!current.next.equals(this.sentinel) && current.next.theValue!=null && 0>= data.compareTo(current.next.theValue)) {
+					nouvelElement = new Element(data,sentinel);
+					current.next = nouvelElement;
+					this.size++;
+				}
+			}
+			
+		}
+	}
+	
+	/**
+	 * vérifie si la liste est vide ou non 
+	 */
+	public boolean isEmpty() {
+		boolean var;
+		if (this.size == 0) {
+			var = true;
+		}else {
+			var = false;
+		}
+		return var;
+	}
+	
+	/**
+	 * renvoie la taille a l'instant T de la liste
+	 */
+	public int getSize() {
+		return this.size;
+	}
+	
+	public String toString() {
+		String texte = "[";
+		if (!isEmpty()) {
+		    Element monCur = sentinel.next;
+		    for (int i = 0; i < this.size; i++) {
+		        texte += monCur.theValue.toString();
+		        if (i < this.size - 1) {
+		            texte += ", ";
+		        }
+		        monCur = monCur.next;
+		    }
+		}
+		return texte;
+		
+	}
+	
+	/**
+	 * inverse la liste
+	 */
+	public void reverseList() {
+		
+	}
+	
+	//public Iterator<T> getIterator(){
+	//
+	//}
+	
+	
+	
+	/**
+	 * classe interne Element qui seront implémenter dans la lInked Sorted List
+	 */
+	private class Element{
+		/**
+		 * lien vers le prochaine élément
+		 */
+		Element next; // connexion à l'élément suivant de la liste
+		
+		/**
+		 * valeur de l'élément
+		 */
+		E theValue;   // donnée stockée
+		
+		/**
+		 * constructeur délément
+		 * @param data_n valeur a données a l'élément
+		 * @param next_n lien a donnée pour faire le lien dans la liste
+		 */
+		Element(E data_n,Element next_n){
+				this.next = next_n;
+				this.theValue = data_n;
+		}
+	}
+}

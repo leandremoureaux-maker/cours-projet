@@ -1,0 +1,14 @@
+package stuctdonnees;
+
+import static org.junit.Assert.*;
+
+import org.junit.Test;
+
+public class TestArbreBinaire {
+
+	@Test
+	public void test() {
+		fail("Not yet implemented");
+	}
+
+}

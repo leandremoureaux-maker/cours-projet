@@ -1,0 +1,73 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "1dd9bef08b8e1ff6e4129652ff266c8cbe9a7444b4e938d73fa961a7fae02fef",
+    "telemetry.devDeviceId": "c2210d9e-9b2f-455b-a4bd-aafe29d575f3",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/sandyuu/cours/BUT2/exam/exam-environment/exam-workspace"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/sandyuu/cours/BUT2/exam/exam-environment/exam-workspace": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/sandyuu/cours/BUT2/exam/exam-environment/exam-workspace",
+            "backupPath": "/home/sandyuu/cours/BUT2/exam/exam-environment/restricted-vscode/user-profile/data/Backups/acf6c9ad003173027cb85e46efa950f4",
+            "uiState": {
+                "mode": 0,
+                "x": 1,
+                "y": 0,
+                "width": 932,
+                "height": 1000
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#390000",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#390000",
+            "editorBackground": "#390000",
+            "titleBarBackground": "#00ff00",
+            "activityBarBackground": "#580000",
+            "sideBarBackground": "#330000",
+            "statusBarBackground": "#00ff00",
+            "statusBarNoFolderBackground": "#b22222"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 0,
+            "sideBarWidth": 383,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 383,
+            "auxiliaryBarWidth": 170,
+            "workspaces": {
+                "4fcfd7e7df49dc6d6414f1ce3b1547ab": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

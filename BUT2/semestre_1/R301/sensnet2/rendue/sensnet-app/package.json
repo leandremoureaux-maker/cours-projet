@@ -1,0 +1,23 @@
+{
+  "name": "sensnet2",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node ./bin/www"
+  },
+  "dependencies": {
+    "cookie-parser": "~1.4.4",
+    "debug": "~2.6.9",
+    "express": "~4.16.1",
+    "express-session": "^1.19.0",
+    "formidable": "^3.5.4",
+    "http-errors": "~1.6.3",
+    "morgan": "~1.9.1",
+    "pug": "2.0.0-beta11",
+    "sensnet-db": "file:../sensnet-db"
+  },
+  "allowScripts": {
+    "core-js@2.6.12": true,
+    "sqlite3": true
+  }
+}

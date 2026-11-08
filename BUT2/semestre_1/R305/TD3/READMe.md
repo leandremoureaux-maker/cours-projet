@@ -1,0 +1,1 @@
+pour sauvegarder le fichier j'utilise CTRL+D

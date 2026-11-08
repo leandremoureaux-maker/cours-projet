@@ -1,0 +1,32 @@
+/**
+ *  local include
+ */
+// #include "network.h"
+
+/**
+ *   System includes
+ */
+#include <netinet/in.h>
+#include <sys/socket.h>
+
+#include <arpa/inet.h>
+#include <netdb.h>
+#include <string.h>
+#include <unistd.h>
+
+/**
+ * @brief créaction du socket
+ *
+ * @param port_t port du socket
+ * @param host host (ici localhost ou 127.0.0.1)
+ */
+void socket_add(int port_t, char *host) {
+  struct sockaddr_in addr;
+  addr.sin_family = AF_INET;
+  addr.sin_port = htons(port_t);
+
+  struct hostent *server = gethostbyname(host);
+  memcpy(&addr.sin_addr.s_addr, server->h_addr, server->h_length);
+}
+
+void socket_remove()

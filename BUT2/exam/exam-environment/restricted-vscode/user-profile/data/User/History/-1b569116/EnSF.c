@@ -1,0 +1,18 @@
+#include "logger.h"
+
+
+ // Structure de donnees recus par le socket
+typedef struct log_msg_s {
+    char app[16]; // le nom de l’application
+    logger_level_t level; // le niveau de log
+    char msg[256]; // le message de log
+} log_msg_t;
+
+
+// Enumeration des niveaux de log
+typedef enum : uint8_t {
+    LOG_LEVEL_DEBUG = 0, // messages de debug
+    LOG_LEVEL_INFO, // messages d’information
+    LOG_LEVEL_WARN, // messages d’avertissement
+    LOG_LEVEL_ERROR // messages d’erreur
+} logger_level_t;

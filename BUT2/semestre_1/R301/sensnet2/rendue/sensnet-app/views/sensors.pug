@@ -1,0 +1,22 @@
+extends layout
+
+block content
+  a.btn(href='disconnect') déconnexion
+  form(method='post')
+    h1 Mes Capteurs
+  .conteneur-capteurs
+    table
+      thead
+        tr
+          th ID Capteur
+          th Longitude
+          th Latitude
+          th Altitude
+      tbody
+        each s in sensors
+          tr
+            td= s.suid
+            td= s.longitude
+            td= s.latitude
+            td= s.altitude
+    a.btn(href='newSensors') ajouter
