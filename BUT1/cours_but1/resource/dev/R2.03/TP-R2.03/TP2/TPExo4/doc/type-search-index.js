@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"<Unnamed>","l":"My1Exception","k":"13"},{"p":"<Unnamed>","l":"My2Exception","k":"13"},{"p":"<Unnamed>","l":"TestException"}];updateSearchResults();

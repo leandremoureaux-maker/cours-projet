@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.HBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.EvalSceneController">
+    <top>
+        <BorderPane>
+            <left>
+                <Button text="Retour" onAction="#handleBack"/>
+            </left>
+
+            <center>
+                <Label fx:id="studentNameLabel"/>
+            </center>
+        </BorderPane>
+    </top>
+    <center>
+        <fx:include fx:id="evalTableInclude" source="eval_table.fxml"/>
+    </center>
+    <right>
+        <fx:include fx:id="evalFormInclude" source="eval_form.fxml"/>
+    </right>
+</BorderPane>

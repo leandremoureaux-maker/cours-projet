@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+
+<TableView xmlns:fx="http://javafx.com/fxml"
+           fx:controller="controller.EvalTableController"
+           fx:id="table"
+           editable="true">
+
+    <columns>
+        <TableColumn fx:id="noteCol" text="Note" prefWidth="200"/>
+        <TableColumn fx:id="coeffCol" text="Coefficient" prefWidth="200"/>
+        <TableColumn fx:id="actionCol" text="Actions" prefWidth="200"/>
+    </columns>
+
+</TableView>

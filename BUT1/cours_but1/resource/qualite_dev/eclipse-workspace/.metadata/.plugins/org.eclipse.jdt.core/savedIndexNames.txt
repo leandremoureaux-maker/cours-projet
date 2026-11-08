@@ -1,0 +1,6 @@
+INDEX VERSION 1.134+/home/sandyuu/cours/save_cours_linux/cours_général/cours_but1/resource/qualite_dev/eclipse-workspace/.metadata/.plugins/org.eclipse.jdt.core
+1192637205.index
+2492871984.index
+228549770.index
+1865797976.index
+3817932198.index

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+
+<TableView xmlns:fx="http://javafx.com/fxml"
+           fx:controller="controller.StudentTableController"
+           fx:id="table"
+           editable="true">
+    <columns>
+        <TableColumn fx:id="nameCol" text="Nom" prefWidth="150"/>
+        <TableColumn fx:id="firstNameCol" text="Prénom" prefWidth="150"/>
+        <TableColumn fx:id="avgCol" text="Moyenne" prefWidth="150"/>
+        <TableColumn fx:id="actionCol" text="Actions" prefWidth="200"/>
+    </columns>
+</TableView>

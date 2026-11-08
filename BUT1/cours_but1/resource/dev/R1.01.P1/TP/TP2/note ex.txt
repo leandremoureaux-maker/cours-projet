@@ -1,0 +1,4 @@
+ex2.1
+termine : toute les executions positive
+termine pas :toutes les executions negative
+role: le programme est de soustraire la valeur la plus grande a la plus petite

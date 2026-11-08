@@ -1,0 +1,2 @@
+12:52:54.830 [main] INFO  com.example.ExampleClass -  Ceci est un message d’information. 
+12:52:54.831 [main] ERROR com.example.ExampleClass -  Ceci est un message d’erreur. 

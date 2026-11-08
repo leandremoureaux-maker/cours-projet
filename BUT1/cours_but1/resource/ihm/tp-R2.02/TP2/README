@@ -1,0 +1,10 @@
+(sous mon linux)
+
+compilation : javac --module-path $PATH_TO_FX --add-modules javafx.controls -d ../class ../src/CharacterSheet.java   
+
+Éxécution : java --module-path $PATH_TO_FX --add-modules javafx.controls CharacterSheet
+
+génération de javadoc : javadoc -private -author -d ../doc/ \
+--module-path $PATH_TO_FX \
+--add-modules javafx.controls \
+../src/CharacterSheet.java

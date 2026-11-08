@@ -1,0 +1,14 @@
+compiler : 
+javac --module-path $PATH_TO_FX --add-modules javafx.controls,javafx.fxml -d ../class -sourcepath ../src `find ../ -name '*.java'`
+(depuis le dossier ws)
+
+executer : 
+java --module-path $PATH_TO_FX --add-modules javafx.controls,javafx.fxml -cp ../class view.EvalApp     
+executer avec bdd: 
+java --module-path $PATH_TO_FX --add-modules javafx.controls,javafx.fxml -cp "../class:../lib/mysql-connector-j-9.7.0.jar" view.EvalApp
+
+
+
+Ayant de nouveau été malade ce week-end et cloué au lit, je vous prie de m'excuser pour le manque d'avancement de ce TP. J'ai essayé d'avancer au maximum pendant l'heure de cours où j'étais présent et par la suite, 
+mais je n'ai malheureusement pas pu faire plus à cause de mon état de santé.
+Je vous prie de bien vouloir m'excuser, en vous souhaitant une bonne journée / soirée.

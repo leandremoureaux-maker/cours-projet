@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "ed2394ca994b3d80",
+    "type": "split",
+    "children": [
+      {
+        "id": "e15b4bdfaa6e1231",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0cec8a077a4d7055",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "cours_but1/resource/dev/R2.03/TD/cours.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "cours"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c3de1de2271117eb",
+    "type": "split",
+    "children": [
+      {
+        "id": "f497386a9909600a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "35bbf67282eedba5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "c5693c1d817e3008",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b7a6b94a7520b5ec",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "right": {
+    "id": "5a861d810981afb3",
+    "type": "split",
+    "children": [
+      {
+        "id": "24a67365b958071b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a95e4cfe94c9eb69",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "52205b0ebff35671",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "9698ea156f0098e2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2aa1252b99699dd3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer une nouvelle toile": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "0cec8a077a4d7055",
+  "lastOpenFiles": [
+    "cours_but1/resource/dev/R2.03/TP-R2.03/TP3/TPMoney/src/BadCurrencyException.java",
+    "cours_but1/resource/dev/R2.03/TP-R2.03/TP3/TPMoney/src/MoneyBag.java",
+    "cours_but1/resource/dev/R2.03/TP-R2.03/TP3/TPMoney/src/Money.java",
+    "cours_but1/resource/BDD/R2.06/cours.md",
+    "cours_but1/resource/BDD/R2.06/root password.md",
+    "cours_but1/SAE/S2.02/TP S2.02.md",
+    "cours_but1/resource/code machine r2.05.md",
+    "cours_but1/resource/ihm/commande.md",
+    "cours_but1/resource/ihm/tp-R2.02/TP4/assets/style/style.css",
+    "cours_but1/resource/ihm/tp-R2.02/TP4/assets/style",
+    "cours_but1/resource/ihm/tp-R2.02/TP4/assets/images/iut-vannes-logo-2020-hd.jpg",
+    "cours_but1/resource/ihm/tp-R2.02/TP4/assets/images",
+    "cours_but1/resource/ihm/tp-R2.02/TP4/assets",
+    "cours_but1/resource/ihm/tp-R2.02/TP4/class/view/student_table.fxml",
+    "cours_but1/resource/ihm/tp-R2.02/TP4/class/view/student_scene.fxml",
+    "cours_but1/resource/ihm/tp-R2.02/TP4/class/view/student_form.fxml",
+    "cours_but1/resource/ihm/tp-R2.02/TP4/class/view/eval_table.fxml",
+    "cours_but1/resource/ihm/tp-R2.02/TP4/class/assets/images/iut-vannes-logo-2020-hd.jpg",
+    "cours_but1/code ubuntu virtualbox.md",
+    "cours_but1/resource/ihm/racourcis javafx.md",
+    "cours_but1/resource/anglais/cours.md",
+    "cours_but1/resource/dev/R2.03/TP-R2.03/TP2/cours.md",
+    "cours_but1/resource/AL2.01 notes cm.md",
+    "cours_but1/resource/gestion/cours.md",
+    "2026-04-08.md",
+    "cours_but1/resource/ihm/cm/cours.md",
+    "cours_but1/resource/orga/cours a compléter sur le poly.md",
+    "cours_but1/resource/orga/corus.canvas",
+    "cours_but1/resource/droit/droit.md",
+    "cours_but1/resource/dev/R2.01/TD/TD7.md",
+    "cours_but1/resource/dev/R1.01.P2/TD/TD4.md",
+    "Pasted image 20260324103319.png",
+    "cours_but1/resource/BDD/R2.06/correction ct 2 (R1.05).md",
+    "cours_but1/resource/Untitled.md",
+    "cours_but1/resource/dev/R1.01.P2/CM/note cm.md",
+    "Excalidraw/Drawing 2025-12-01 08.52.02.excalidraw.md",
+    "cours_but1/resource/BDD/R1.05/part2/note.md",
+    "cours_but1/resource/BDD/R1.05/part2/TP/note dockers.md",
+    "Excalidraw/logo_green_shower.md",
+    "cours_but1/resource/dev/R1.01.P2/TPs/TP2/fait-pasfait-afaire.md",
+    "cours_but1/resource/éco/Polarisation des emplois.png",
+    "cours_but1/resource/dev/R1.01.P2/TPs/TP2/javaDoc/resources/x.png",
+    "cours_but1/resource/dev/R1.01.P2/TPs/TP2/javaDoc/resources/glass.png",
+    "cours_but1/resource/dev/R1.01.P2/TPs/TP_SimplesTableau/javaDoc/resources/x.png",
+    "cours_but1/resource/dev/R1.01.P2/TPs/TP_SimplesTableau/javaDoc/resources/glass.png",
+    "Pasted image 20251017142211.png",
+    "Pasted image 20251008083810.png"
+  ]
+}

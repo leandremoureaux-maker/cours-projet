@@ -1,0 +1,27 @@
+.root {
+    -fx-font-family: "Arial";
+}
+
+.theme-site {
+    -fx-background-color: #702c91;
+}
+
+.button {
+    -fx-background-color: #702c91;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.6), 5, 0.0, 0, 1);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.secondary-button {
+    -fx-background-color: #ceaae0;
+}
+
+.button:hover {
+    -fx-background-color: #ceaae0;
+}
+
+.label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}

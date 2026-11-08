@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="expressionHistory">
+	</section>
+	<section name="conditionHistory">
+		<item key="conditionHistoryEntry_0" value="i==3 || i==4"/>
+		<item key="conditionHistoryEntryCount" value="8"/>
+		<item key="conditionHistoryEntry_1" value="i == 3 || i == 4"/>
+		<item key="conditionHistoryEntry_2" value="i == 3 || i==4"/>
+		<item key="conditionHistoryEntry_3" value="if(i==3 &amp;&amp; i==4)"/>
+		<item key="conditionHistoryEntry_4" value="int i=3 &amp;&amp; i=4;"/>
+		<item key="conditionHistoryEntry_5" value="int i=3;&#x0A;i=4;"/>
+		<item key="conditionHistoryEntry_6" value="i=3;&#x0A;i=4;"/>
+		<item key="conditionHistoryEntry_7" value="i==3&#x0A;i==4"/>
+	</section>
+	<section name="org.eclipse.jdt.internal.debug.ui.ExpressionInformationControlCreator$ExpressionInformationControl">
+		<item key="WIDTH" value="606"/>
+		<item key="HEIGHT" value="210"/>
+		<item key="SashWeightTree" value="500"/>
+		<item key="SashWeightDetails" value="500"/>
+	</section>
+</section>

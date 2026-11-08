@@ -1,0 +1,13 @@
+!SESSION 2026-04-08 11:24:15.184 -----------------------------------------------
+eclipse.buildId=4.39.0.20260305-0817
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=fr_FR
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.eclipse.epp.package.java.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-04-08 11:24:16.783
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-04-08 11:24:40.874
+!MESSAGE Logback config file: /home/sandyuu/cours/save_cours_linux/cours_général/cours_but1/resource/qualite_dev/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.7.101.20251017-1242.xml

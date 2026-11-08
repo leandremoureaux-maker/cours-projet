@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.StudentSceneController">
+    <top>
+        <BorderPane>
+            <left>
+                <Label text="Liste des étudiants" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+            </left>
+            <right>
+                <Button text="Me deconnecter" onAction="#disconnect"/>
+            </right>
+        </BorderPane>
+    </top>
+    <left>
+        <Button text="Debug:Clear" onAction="#handleClear"/>
+    </left>
+    <center>
+        <fx:include fx:id="tableInclude" source="student_table.fxml"/>
+    </center>
+    <right>
+        <fx:include fx:id="formInclude" source="student_form.fxml"/>
+    </right>
+</BorderPane>

@@ -1,0 +1,7 @@
+com/mycompany/app/App.class
+BadCurrencyException.class
+MoneyBag.class
+Money.class
+NotTheSameException.class
+IMoney.class
+com/example/ExampleClass.class
