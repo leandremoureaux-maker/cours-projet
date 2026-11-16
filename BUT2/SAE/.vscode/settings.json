@@ -1,0 +1,5 @@
+{
+    "rust-analyzer.linkedProjects": [
+        "./dev/adm-it/daemon/Cargo.toml"
+    ]
+}
