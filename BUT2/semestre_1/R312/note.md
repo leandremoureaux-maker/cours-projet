@@ -54,11 +54,3 @@ the email include:
 
 
 
-
-
-je préfère me boire une pression que d'être sous opression
-
-on nique la bac pour nos fac
-
-je savais pas qu'étudier ça rendais déprimer?
-
