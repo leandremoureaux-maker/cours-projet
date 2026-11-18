@@ -6,7 +6,33 @@
     + {abstract} int takeTurn(headSize : int)
 }
 
++class "HumanPlayer"{
+    - scanner : Scanner
+    +HumanPlayer(name : String, scanner : Scanner)
+    + int takeTurn(heapSize : int)
+}
 
++class "ComputerPlayer"{
+    +computerPlayer(name : String)
+    + int takeTurn(heapSize : int)
+}
 
++class "NimGame"{
+    - heapSize : int
+    - currentPlayerIndex : int
+    +NimGame(initialHeapSize : int, player1 : Player, player2 : Player)
+    + void play()
+}
 
++class "NimGameMain"{
+    + {static} void main(args : String[])
+}
+
+Player --> NimGame : "- Player[] players" 
+Player --^ComputerPlayer
+Player --^HumanPlayer
+NimGameMain .. Player
+NimGameMain .. ComputerPlayer
+NimGameMain .. HumanPlayer
+NimGameMain .. NimGame
 @enduml
