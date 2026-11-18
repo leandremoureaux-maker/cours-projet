@@ -1,0 +1,12 @@
+@startuml
++abstract class "Player"{
+    # name : String
+    +Player(name : String)
+    + String getName()
+    + {abstract} int takeTurn(headSize : int)
+}
+
+
+
+
+@enduml
