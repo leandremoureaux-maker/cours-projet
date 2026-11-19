@@ -18,8 +18,6 @@ Map<String,String> son={
   '_': '',    // silence
 };
 
-
-
 Future<void> main(List<String> args) async {
   final int bpm = args.isNotEmpty ? int.parse(args[0]) : 100;
   final String motif = args.length > 1 ? args[1] : 'N C C N';
