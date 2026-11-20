@@ -7,7 +7,6 @@
 }
 
 +class "HumanPlayer"{
-    - scanner : Scanner
     +HumanPlayer(name : String, scanner : Scanner)
     + int takeTurn(heapSize : int)
 }
@@ -28,11 +27,17 @@
     + {static} void main(args : String[])
 }
 
-Player --> NimGame : "- Player[] players" 
++class "Scanner"{}
+
+NimGame "*"-->"1..2" Player  : "- Player[] players" 
+HumanPlayer "*"-->"1" Scanner : "- scanner : Scanner"
 Player --^ComputerPlayer
 Player --^HumanPlayer
-NimGameMain .. Player
-NimGameMain .. ComputerPlayer
-NimGameMain .. HumanPlayer
-NimGameMain .. NimGame
+NimGameMain ..>  Player
+NimGameMain ..> ComputerPlayer
+NimGameMain ..> HumanPlayer
+NimGameMain ..> NimGame
+
+
 @enduml
+
