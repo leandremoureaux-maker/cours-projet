@@ -1,5 +1,3 @@
-
-
 vocabulaire : 
 client/customer : client
 stakeholder : partie prennante
@@ -50,6 +48,26 @@ the email include:
 	- agenda items
 	- [some preparation requirements]
 	- contact information
+
+
+
+8)
+I -
+
+| surgery           | an operation                                                                                                                                             |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| a fitness tracker | Device following and recording someone’s movements or something                                                                                          |
+| likely            | probably                                                                                                                                                 |
+| to monitor        | To warn, check, control or keep a continuous record of a patient                                                                                         |
+| to permit         | To permit                                                                                                                                                |
+| to crowdsource    | To outsource to an unspecified group of people by making an appeal to the general public on the internet.                                                |
+| to disrupt        | To interrupt (an event, activity or process) by causing a disturbance or problem, to drastically change the structure of (an event, activity or process) |
+| accurate          | Correct in all details; exact                                                                                                                            |
+
+II - 
+
+	1 - In what way is wearable technology likely to disrupt healthcare (in patient-doctor relationship, in doctor-doctor relationship, our relation to our fitness and health, etc…).
+
 
 
 
