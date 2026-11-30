@@ -47,3 +47,46 @@ service téléphonique affiche a bob qu'il a un appel
 | alice reçoit                 | DATA.indication       | srv -> alice           | SDU(6) |
 | Alice raccroche              | DISCONNECT.request    | Alice -> serv N        |        |
 | bob est informé              | DISCONNECT.indication | serv N -> bob          |        |
+
+
+
+ex 4
+2)
+
+| Rôle                                                                                         | couche OSI |
+| -------------------------------------------------------------------------------------------- | ---------- |
+| Établissement et gestion des sessions de communication entre applications                    | 5          |
+| Adressage logique et acheminement des paquets entre réseaux                                  | 3          |
+| Transmission des bits et définition des caractéristiques physiques et électriques du support | 1          |
+| Adressage physique, contrôle d’accès au support et détection des erreurs de transmission     | 2          |
+| Fourniture de services réseau aux applications                                               | 7          |
+| Segmentation, réassemblage et transport de bout en bout des données                          | 4          |
+| Représentation, conversion et encodage des données                                           | 6          |
+
+
+
+3)
+
+
+| couche OSI | protocoles      |
+| ---------- | --------------- |
+| 7          | HTTP / FTP      |
+| 6          | (y'a pas)       |
+| 5          | (y'a pas)       |
+| 4          | TCP / UDP       |
+| 3          | IP / ICMP / ARP |
+| 2          | ARP / ETHERNET  |
+| 1          | (y'a pas)       |
+
+
+4 - 
+
+
+Ta = Tt+Tp
+Tt = t/d
+t = 8*(T+p6+p5+p4+p3+p2)
+Tp = L/V
+
+Tt = t/d
+Tc = (alphaT+4B)*2
+Ta = Tp + Tt+ Tc
