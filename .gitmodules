@@ -1,3 +1,6 @@
 [submodule "BUT2/semestre_1/R307/code"]
 	path = BUT2/semestre_1/R307/code
 	url = git@forgens.univ-ubs.fr:e2501295/r306.git
+[submodule "BUT2/semestre_1/R303/maillegod-r3.03"]
+	path = BUT2/semestre_1/R303/maillegod-r3.03
+	url = git@forgens.univ-ubs.fr:e2501295/maillegod-r3.03.git
