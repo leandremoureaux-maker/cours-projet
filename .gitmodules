@@ -7,3 +7,6 @@
 [submodule "BUT2/SAE/adm-it"]
 	path = BUT2/SAE/adm-it
 	url = git@forgens.univ-ubs.fr:but2info2627/adm-it.git
+[submodule "BUT2/semestre_1/R304/TP/tp-r304"]
+	path = BUT2/semestre_1/R304/TP/tp-r304
+	url = git@forgens.univ-ubs.fr:e2501295/tp-r304.git
