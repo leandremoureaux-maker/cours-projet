@@ -71,27 +71,3 @@ II -
 
 
 
-
-9)
-
-comprehension questions : 
-1: 
-2: 
-3: 
-4: 
-5: 
-
-
-MCQ :
-6: 
-7: 
-8: 
-9: 
-10: 
-
-Expression : 
-11: 
-12: 
-13: 
-14: 
-15: 
